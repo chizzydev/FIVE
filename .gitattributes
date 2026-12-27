@@ -1,0 +1,3 @@
+# Keep Solidity source hashes stable across Windows, macOS and Linux.
+*.sol text eol=lf
+*.json text eol=lf
