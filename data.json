@@ -1,0 +1,439 @@
+{
+  "r": {
+    "version": 1,
+    "mode": "Recorded testnet",
+    "chain": 97,
+    "contract": "0x04f2c7f454cd4e2216a1ff69ae8065c5cbaef6d6",
+    "tx": [
+      {
+        "blockHash": "0xa459ff25670f4524bdeafe8d56fbef8746881b52fb8d333b1468803bb920fdf5",
+        "transactionHash": "0x96942efaf6c729d9cb965b4f789939abb1d19394d6d7773a19d70bd16b417f87",
+        "blockNumber": 150761601,
+        "gasWei": "330719800000000"
+      },
+      {
+        "blockHash": "0xa5794302230d9c00bd92eac3380a3afcde589fc3d253c014657e858b0c294442",
+        "transactionHash": "0x6443e7f014df6b0fcf6380a2ef01a89791efc6a0d54dc7d058320d9495ef4d78",
+        "blockNumber": 150761620,
+        "gasWei": "103772200000000"
+      },
+      {
+        "blockHash": "0xa5794302230d9c00bd92eac3380a3afcde589fc3d253c014657e858b0c294442",
+        "transactionHash": "0xb91461e288d775e4f53375eba563a9f0d3b1aec4a1b7aab8bbabbd7e1ae09d62",
+        "blockNumber": 150761620,
+        "gasWei": "100810400000000"
+      },
+      {
+        "blockHash": "0x53503dfcf2aac368c6c32db150e4233237a1017cddffb1ab2a814aea1b105a56",
+        "transactionHash": "0xfb83ecdfd1d17cae36a20cd3b249dacea0705646b0969005bb4ce820382cb9bb",
+        "blockNumber": 150761638,
+        "gasWei": "227833400000000"
+      },
+      {
+        "blockHash": "0x4bc23a1f0d4a480b238648c5a081438656f4bc31704673d0dd0f3b0338c825de",
+        "transactionHash": "0xab83d7d38f5e702613e7a7836e93682152749772506aee7ce04fb008a056aa96",
+        "blockNumber": 150761693,
+        "gasWei": "109403000000000"
+      }
+    ],
+    "terms": {
+      "priceWei": "611050000000000",
+      "depositWei": "3055250000000000",
+      "sets": [
+        8,
+        9
+      ],
+      "priority": "A",
+      "wallets": [
+        "0xe474457ea70DF40f2A9F62Db052Ece0Ec2D9F4C0",
+        "0x3D5a02DadfaC1890125466901467E296895973d8",
+        "0x0478df1cE1a1140E7BB0FF8835c44A2e34d00765"
+      ]
+    },
+    "decision": "B",
+    "fills": [
+      3,
+      4,
+      2
+    ],
+    "returnedWei": [
+      "1222100000000000",
+      "611050000000000",
+      "1833150000000000"
+    ],
+    "handles": [
+      "0x64e6eb25c9e3a3b18112d76aa0cd0baf3da3305245ff00000000000000610400",
+      "0xc9786eab25ac863bd1a03785817c1bdc8cbbd7d631ff00000000000000610400",
+      "0x86b2ce56b7820c68855a2084967d7116ac64e4e7faff00000000000000610400",
+      "0x264e6952d5434307e9151168b965870b5d4d303a60ff00000000000000610400"
+    ],
+    "proof": "0x07dd169a2fb01d8c3f2b031e6bb8de1c91f6adac88c08cc70c6eb43efbbc52fa2d649fcf64a6ff804b3b99950ccc7f2f921bab8592cebc383ecb7efb6c5fe58f351c69564e3b6aad566ffd6cfd63bfe8f84bb8c919a52d4155bb17554ad80ee3bfe855da6d65016e2ed984a4ccdab7dc1d42507d477912fb114bad5094574ca148511cfd4210b279becb574140495496f988fa9c2cdeb642ab5e3665aec409c5b7d5da660d3d41466b918641a6180244164ce1e2a8cfe1f0c2275c02518a80a0e05f0e1bb6c10898ccdd0605c067d31007a9da4a3532e5dc0a37400defbf259f5fd1e3337f4fd4c1c8c1e49a906ff4df0f354d6ebf8da5d5d7a6ce7930402884342fba921ca8772c5edd35d789158cc4621b30683d9e257964682b4455ed20780029c3876543f3010d2bbc6e554ced087c05d5b9fb149212d144968e4d401dbc471af7b8a21ce399c6fb90786fc623193403a5813e27d0d713ce2f861600da189dadf1b52bb53c96ad20b1eaac9609bc18ba34e19170f2acbde5e741470fc256f1f40137310c1ceb7900876a1087dc903585c82bda324ab4744697577f6fd74762223e5cf5afb3217839735be2bfc54bc3ff3278da7ea4c2a16a811ac626b0e72f080746c901d91c010700000000000000000000000000000000000000000000000000000000000001",
+    "event": {
+      "address": "0x04f2c7f454cd4e2216a1ff69ae8065c5cbaef6d6",
+      "topics": [
+        "0xafafa66d5e4d9416515d6dd24810723ba09420fb203972d0cd169be4125ba12c"
+      ],
+      "data": "0x0000000000000000000000000000000000000000000000000000000000000002000000000000000000000000000000000000000000000000000000000000000300000000000000000000000000000000000000000000000000000000000000040000000000000000000000000000000000000000000000000000000000000002",
+      "blockHash": "0x4bc23a1f0d4a480b238648c5a081438656f4bc31704673d0dd0f3b0338c825de",
+      "blockNumber": "0x8fc70dd",
+      "blockTimestamp": "0x6b2ff05a",
+      "transactionHash": "0xab83d7d38f5e702613e7a7836e93682152749772506aee7ce04fb008a056aa96",
+      "transactionIndex": "0x0",
+      "logIndex": "0x1",
+      "removed": false
+    },
+    "sellerWei": "5499450000000000",
+    "remainingWei": "0",
+    "checked": "2026-12-26",
+    "limits": "Mock pieces only. Compare finish calldata and Filled event. Gas excluded."
+  },
+  "delivery": [
+    {
+      "b": "0x8713084",
+      "to": "0xa2d5f98Df284E4275716fe5785141dC387d56Ab0",
+      "from": "0x85124644F8054BEa37d0F25dC77Cc942a9b53bF7",
+      "mode": 0,
+      "owners": [
+        "0xe474457ea70DF40f2A9F62Db052Ece0Ec2D9F4C0",
+        "0x3D5a02DadfaC1890125466901467E296895973d8",
+        "0x0478df1cE1a1140E7BB0FF8835c44A2e34d00765"
+      ],
+      "ok": true,
+      "errorData": "0x",
+      "gasUsed": "6496833",
+      "sold": "45",
+      "held": [
+        "15",
+        "20",
+        "10"
+      ],
+      "refunds": [
+        "1222100000000000",
+        "611050000000000",
+        "1833150000000000"
+      ],
+      "ids": [
+        "111247",
+        "111248",
+        "111249",
+        "111250",
+        "111251",
+        "111252",
+        "111253",
+        "111254",
+        "111255",
+        "111256",
+        "111257",
+        "111258",
+        "111259",
+        "111260",
+        "111261",
+        "111262",
+        "111263",
+        "111264",
+        "111265",
+        "111266",
+        "111267",
+        "111268",
+        "111269",
+        "111270",
+        "111271",
+        "111272",
+        "111273",
+        "111274",
+        "111275",
+        "111276",
+        "111277",
+        "111278",
+        "111279",
+        "111280",
+        "111281",
+        "111282",
+        "111283",
+        "111284",
+        "111285",
+        "111286",
+        "111287",
+        "111288",
+        "111289",
+        "111290",
+        "111291"
+      ],
+      "account": [
+        "0x569beD783336477b16F13bCafd458F06E55f38f0",
+        "0xCAB1Dcd359f1fE4a3beF18db4775f6987Bf6e142",
+        "0x5421246C51804E65610C71A2d756e9e1ae3AEE42"
+      ],
+      "proceeds": "0"
+    },
+    {
+      "b": "0x8713084",
+      "to": "0xa2d5f98Df284E4275716fe5785141dC387d56Ab0",
+      "from": "0x85124644F8054BEa37d0F25dC77Cc942a9b53bF7",
+      "mode": 1,
+      "owners": [
+        "0xe474457ea70DF40f2A9F62Db052Ece0Ec2D9F4C0",
+        "0x3D5a02DadfaC1890125466901467E296895973d8",
+        "0x0478df1cE1a1140E7BB0FF8835c44A2e34d00765"
+      ],
+      "ok": false,
+      "errorData": "0x09d703a0",
+      "gasUsed": "5154515",
+      "sold": "0",
+      "held": [
+        "0",
+        "0",
+        "0"
+      ],
+      "refunds": [
+        "3055250000000000",
+        "3055250000000000",
+        "3055250000000000"
+      ],
+      "ids": [],
+      "account": [
+        "0x569beD783336477b16F13bCafd458F06E55f38f0",
+        "0xCAB1Dcd359f1fE4a3beF18db4775f6987Bf6e142",
+        "0x5421246C51804E65610C71A2d756e9e1ae3AEE42"
+      ],
+      "proceeds": "0"
+    }
+  ],
+  "quotes": [
+    {
+      "id": 46,
+      "trader": "0x369bE565077353A26bd7a1C1F3db70fD64De40f2",
+      "cap": "1000",
+      "target": "12100000000000000000",
+      "n": 5,
+      "pays": "61105000000000000"
+    },
+    {
+      "id": 146,
+      "trader": "0x369bE565077353A26bd7a1C1F3db70fD64De40f2",
+      "cap": "10000",
+      "target": "12100000000000000000",
+      "n": 5,
+      "pays": "6110500000000000"
+    },
+    {
+      "id": 134,
+      "trader": "0x369bE565077353A26bd7a1C1F3db70fD64De40f2",
+      "cap": "100000",
+      "target": "12100000000000000000",
+      "n": 5,
+      "pays": "611050000000000"
+    }
+  ],
+  "vectors": {
+    "planning": {
+      "units": "hundred-millionths of BNB",
+      "prices": [
+        6110500,
+        611050,
+        61105
+      ],
+      "sets": [
+        200,
+        2000,
+        20000
+      ],
+      "max": 20,
+      "cases": [
+        {
+          "groups": [
+            [
+              10,
+              122405000
+            ],
+            [
+              1190,
+              5000
+            ]
+          ],
+          "counts": [
+            200,
+            200,
+            200
+          ],
+          "pieces": 1000
+        },
+        {
+          "groups": [
+            [
+              100,
+              11610000
+            ],
+            [
+              100,
+              620000
+            ],
+            [
+              1000,
+              7000
+            ]
+          ],
+          "counts": [
+            100,
+            2000,
+            3000
+          ],
+          "pieces": 10000
+        },
+        {
+          "groups": [
+            [
+              1000,
+              1165000
+            ],
+            [
+              100,
+              615000
+            ],
+            [
+              100,
+              35000
+            ]
+          ],
+          "counts": [
+            0,
+            1100,
+            20000
+          ],
+          "pieces": 100000
+        },
+        {
+          "groups": [
+            [
+              1200,
+              1025000
+            ]
+          ],
+          "counts": [
+            0,
+            1200,
+            19200
+          ],
+          "pieces": 0
+        },
+        {
+          "groups": [
+            [
+              1000,
+              1230000
+            ],
+            [
+              200,
+              0
+            ]
+          ],
+          "counts": [
+            0,
+            2000,
+            20000
+          ],
+          "pieces": 100000
+        }
+      ]
+    },
+    "proposed": {
+      "units": "millionths of tBNB",
+      "prices": [
+        1010,
+        606
+      ],
+      "sets": [
+        6,
+        10
+      ],
+      "deposit": 3030,
+      "cases": [
+        {
+          "limits": [
+            2020,
+            2020,
+            2020
+          ],
+          "counts": [
+            6,
+            9
+          ],
+          "choice": "A",
+          "fills": [
+            2,
+            2,
+            2
+          ]
+        },
+        {
+          "limits": [
+            1818,
+            1818,
+            2424
+          ],
+          "counts": [
+            4,
+            10
+          ],
+          "choice": "B",
+          "fills": [
+            3,
+            3,
+            4
+          ]
+        },
+        {
+          "limits": [
+            1919,
+            1919,
+            2222
+          ],
+          "counts": [
+            4,
+            9
+          ],
+          "choice": "none",
+          "fills": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "limits": [
+            3030,
+            3030,
+            0
+          ],
+          "counts": [
+            6,
+            10
+          ],
+          "choice": "B",
+          "fills": [
+            5,
+            5,
+            0
+          ]
+        },
+        {
+          "limits": [
+            3030,
+            3030,
+            3030
+          ],
+          "counts": [
+            9,
+            15
+          ],
+          "choice": "B",
+          "fills": [
+            4,
+            3,
+            3
+          ]
+        }
+      ]
+    }
+  }
+}

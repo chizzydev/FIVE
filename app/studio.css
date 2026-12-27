@@ -1,0 +1,147 @@
+.importer form {
+  display: grid;
+  grid-template-columns: minmax(90px, 160px) auto;
+  justify-content: start;
+}
+.importer form input {
+  height: 50px;
+}
+.studio h2 {
+  margin-bottom: 20px;
+}
+.studio #answer {
+  scroll-margin: 20px;
+}
+.studio #answer:focus {
+  outline-offset: 8px;
+}
+@media (max-width: 700px) {
+  .importer form {
+    grid-template-columns: minmax(90px, 1fr) auto;
+  }
+  .importer form button {
+    padding: 12px;
+  }
+  .studio .actions {
+    margin: 14px 0;
+  }
+  .studio > p {
+    margin: 12px 0;
+  }
+  .studio h2 {
+    margin-bottom: 14px;
+  }
+  .studio > .workspace {
+    margin-top: 22px;
+  }
+}
+.studio {
+  max-width: 1260px;
+}
+.studio form {
+  align-items: end;
+}
+.studio form label {
+  margin: 0;
+  max-width: 240px;
+}
+.studio form input {
+  margin-bottom: 0;
+}
+.studio .workspace aside {
+  position: static;
+}
+.studio li {
+  margin-bottom: 14px;
+}
+.roll {
+  height: 56px;
+  background: #d9d4c8;
+  position: relative;
+  margin: 26px 0;
+}
+.roll i,
+.flow i {
+  display: block;
+  height: 100%;
+  background: var(--fire);
+}
+.roll:after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: repeating-linear-gradient(90deg, transparent 0 calc(2% - 2px), var(--paper) calc(2% - 2px) 2%);
+}
+.inquiry {
+  display: grid;
+  grid-template-columns: minmax(0, 0.88fr) minmax(0, 1.12fr);
+  gap: 5%;
+  margin: 42px 0;
+  align-items: start;
+}
+.inquiry > div:first-child {
+  position: sticky;
+  top: 16px;
+}
+.inquiry > div:first-child button {
+  width: 100%;
+  border: 0;
+  border-top: 1px solid var(--line);
+  border-radius: 0;
+  text-align: left;
+  justify-content: flex-start;
+  gap: 14px;
+  padding: 20px 12px;
+  line-height: 1.45;
+  white-space: normal;
+}
+.inquiry button[aria-pressed="true"] {
+  background: var(--ink);
+  color: var(--white);
+}
+.inquiry button[aria-pressed="true"] small {
+  color: var(--fire);
+}
+.flow {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  gap: 6px;
+  padding: 12px 0;
+}
+.flow > div {
+  height: 10px;
+  background: #d7d2c8;
+  grid-column: span 2;
+}
+.flow span:last-child {
+  font: 13px var(--mono);
+  grid-column: span 2;
+}
+.inquiry .audit {
+  padding-top: 18px;
+  border-top: 1px solid var(--line);
+}
+@media (max-width: 1100px) {
+  nav {
+    gap: 15px;
+  }
+}
+@media (max-width: 850px) {
+  .inquiry {
+    display: block;
+  }
+  .inquiry > div:first-child {
+    position: static;
+    margin-bottom: 32px;
+  }
+  .inquiry > div:first-child button {
+    padding: 10px 6px;
+  }
+  .studio .actions button {
+    white-space: normal;
+  }
+  .studio form label {
+    max-width: 100%;
+  }
+}

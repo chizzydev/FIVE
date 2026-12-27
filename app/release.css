@@ -1,0 +1,178 @@
+nav a[aria-current="page"] {
+  color: var(--fire);
+  box-shadow: inset 0 -2px var(--fire);
+}
+.hero h1 {
+  font-size: min(5.68vw, 107px);
+  line-height: 1.04;
+  margin: 32px 0 24px;
+}
+.hero h1 em {
+  display: inline-block;
+  padding-top: 0.07em;
+  color: var(--fire);
+  letter-spacing: -0.06em;
+}
+.hero .hint {
+  color: #c3bfb9;
+  font-size: 14px;
+  margin-top: 18px;
+}
+.hint a {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.hero .actions {
+  margin-top: 30px;
+}
+.hero .actions a {
+  gap: 12px;
+}
+.hero figure {
+  width: 102%;
+  margin: auto;
+}
+.hero figcaption,
+.hero figure.joined figcaption {
+  font: 500 11px / 1.45 var(--mono);
+  letter-spacing: 0.035em;
+  text-transform: uppercase;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  color: #ded6ca;
+  min-height: 44px;
+}
+.hero button.assemble {
+  border: 1px solid #62534c;
+  background: #1a1b1d;
+  color: #ff8766;
+  padding: 10px 12px;
+  min-height: 44px;
+  font: inherit;
+  letter-spacing: inherit;
+  text-transform: inherit;
+}
+.hero button.assemble:hover {
+  border-color: var(--fire);
+}
+.primer {
+  max-width: 62ch;
+  margin: -8px 0 28px;
+}
+#compare .note {
+  margin-bottom: 22px;
+}
+.inquiry .line,
+.audit .line,
+.live .line {
+  gap: 12px;
+}
+.inquiry .flow > div {
+  border-radius: 1px;
+}
+.inquiry > div:first-child button {
+  min-height: 48px;
+}
+.live .role button,
+.studio button,
+summary,
+.line {
+  min-height: 44px;
+}
+.live .notice button {
+  margin-top: 12px;
+}
+.live .notice {
+  scroll-margin: 20px;
+}
+:focus-visible {
+  outline: 3px solid #ba461c;
+  outline-offset: 4px;
+}
+.dark :focus-visible,
+header :focus-visible,
+footer :focus-visible {
+  outline-color: #ff997d;
+}
+@media (max-width: 1050px) {
+  .hero .actions a {
+    font-size: 14px;
+    gap: 8px;
+    padding: 12px;
+  }
+  .hero figcaption,
+  .hero figure.joined figcaption {
+    font-size: 10px;
+    gap: 8px;
+  }
+}
+@media (max-width: 850px) {
+  .hero .actions a {
+    padding: 10px;
+    min-height: 48px;
+  }
+  .hero .actions svg {
+    display: none;
+  }
+}
+@media (max-width: 700px) {
+  .hero h1 {
+    font-size: 11.15vw;
+    letter-spacing: -0.072em;
+    margin: 19px 0 16px;
+  }
+  .hero {
+    padding-top: 30px;
+  }
+  .hero figure {
+    max-width: 380px;
+  }
+  .hero .actions {
+    margin-top: 19px;
+    gap: 8px;
+  }
+  .hero .actions a {
+    padding: 11px 14px;
+  }
+  .hero .hint {
+    margin-top: 14px;
+    font-size: 13px;
+  }
+  .hero figcaption,
+  .hero figure.joined figcaption {
+    display: grid;
+    justify-items: center;
+    margin-top: -14px;
+  }
+  .hero p {
+    font-size: 16px;
+    line-height: 1.45;
+  }
+  .hero small {
+    font-size: 10.5px;
+  }
+  .primer {
+    margin: 0 0 20px;
+  }
+  .inquiry .line,
+  .live .line,
+  .studio .line {
+    flex-wrap: wrap;
+  }
+  .inquiry .flow span:last-child {
+    font-size: 13px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::after,
+  *::before {
+    transition: none;
+    animation: none;
+  }
+}

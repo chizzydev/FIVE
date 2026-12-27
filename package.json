@@ -1,0 +1,55 @@
+{
+  "type": "module",
+  "name": "five",
+  "engines": {
+    "node": "24.x"
+  },
+  "version": "1.0.0",
+  "description": "Private TapeFour launch planning and verifiable BSC Testnet settlement",
+  "scripts": {
+    "build": "node prepare.cjs && next build --webpack",
+    "start:railway": "next start -H 0.0.0.0",
+    "start": "next start -H 127.0.0.1 -p 3515",
+    "test": "node --experimental-strip-types --test tests.mjs live-tests.mjs v2-tests.mjs openfour/test.mjs",
+    "typecheck": "tsc --noEmit",
+    "lint": "biome lint app domain.ts",
+    "e2e": "node qa.mjs",
+    "verify:receipts": "node operator/audit.mjs --receipts",
+    "verify:openfour": "node operator/openfour.mjs",
+    "verify:v2": "node operator/audit.mjs --v2",
+    "verify:live": "node operator/audit.mjs",
+    "test:controls": "node operator/controls.mjs",
+    "verify:all": "npm run verify:live && npm run verify:v2",
+    "test:release": "node operator/hardening.mjs && node operator/release.mjs && node operator/check-evidence.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@biomejs/biome": "2.6.12",
+    "@fhevm/sdk": "0.13.9",
+    "@fhevm/solidity": "0.13.4",
+    "@fontsource-variable/geist": "6.0.0",
+    "@fontsource-variable/geist-mono": "6.0.0",
+    "@fontsource-variable/newsreader": "6.0.0",
+    "@playwright/test": "1.66.1",
+    "@types/node": "26.6.12",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "@zama-fhe/sdk": "3.10.0",
+    "esbuild": "0.28.2",
+    "ethers": "6.18.0",
+    "lucide-react": "1.96.0",
+    "next": "16.5.3",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "solc": "0.8.26",
+    "tfhe": "1.4.0-alpha.3",
+    "typescript": "5.9.3",
+    "viem": "2.58.15"
+  },
+  "private": true,
+  "overrides": {
+    "tmp": "0.2.7"
+  }
+}

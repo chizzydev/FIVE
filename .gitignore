@@ -1,0 +1,14 @@
+node_modules/
+.next/
+public/tfhe/
+public/zama-worker.js
+*.tsbuildinfo
+.env*
+shots/
+next-env.d.ts
+*.pem
+*.key
+*.log
+playwright-report/
+test-results/
+.railway/

@@ -1,0 +1,1 @@
+{"linter":{"rules":{"suspicious":{"noArrayIndexKey":"off"},"style":{"noDescendingSpecificity":"off"}}},"formatter":{"lineWidth":110,"indentStyle":"space","indentWidth":2}}
